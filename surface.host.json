@@ -5,6 +5,11 @@
   "role": "api",
   "title": "VERIFRAX API",
   "description": "Canonical API host boundary for the VERIFRAX public perimeter. This surface exposes API-host identity and bounded tool access only. It does not constitute governed execution, publish proof, determine verification truth, issue authority, operate archive retrieval, or accept intake.",
+  "entry": {
+    "headline": "Try every API operation from this page.",
+    "promise": "This page lists each operation the API publishes and lets you call it. You see the status, the time and the body, exactly as your own code would. Free, with no key.",
+    "audience": "For developers who want to see what answers before they write a line."
+  },
   "deployMode": "static-root",
   "adjacentHosts": {
     "Execution": "https://api.verifrax.net",
